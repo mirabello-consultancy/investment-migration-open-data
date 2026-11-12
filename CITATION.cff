@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Mirabello Investment Migration Programmes: Open Sample"
+authors:
+  - name: "Mirabello Consultancy Ltd."
+    website: "https://www.mirabelloconsultancy.com"
+date-released: 2026-11-12
+version: "2026-11-11"
+license: CC-BY-4.0
+url: "https://mcp.mirabelloconsultancy.com/"
+repository: "https://www.mirabelloconsultancy.com/open-data"
+identifiers:
+  - type: url
+    value: "https://www.mirabelloconsultancy.com/open-data/mirabello-open-sample.csv"
+keywords: [citizenship by investment, golden visa, residence by investment, immigration, MCP]

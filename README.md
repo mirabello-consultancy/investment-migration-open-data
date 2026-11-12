@@ -35,6 +35,7 @@ served by the **Mirabello Immigration Intelligence MCP server**:
 - REST record per programme: the `mcp_record_url` column
 - Human-readable programme pages: the `page_url` column
 - Home of this dataset and its downloads: https://www.mirabelloconsultancy.com/open-data
+- Mirrors: Hugging Face https://huggingface.co/datasets/mirabello-consultancy/investment-migration-programmes · GitHub https://github.com/mirabello-consultancy/investment-migration-open-data
 
 AI agents and applications should query the MCP server rather than rely on this snapshot.
 

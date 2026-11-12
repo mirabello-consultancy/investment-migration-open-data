@@ -61,6 +61,15 @@ is published; where the two disagree the figure is withheld, never averaged. Gov
 diligence, family costs, processing times and other details are not in this sample: they are in the
 live MCP record.
 
+## Verification log
+
+`mirabello-verification-log.csv` records, for the same programmes, which field was verified, when, and against
+which official source: 574 field verifications, 364 of them since 1 September 2026. It
+contains no figures; the values are in the live MCP record. Columns: `programme_id`, `programme`, `type`,
+`field`, `verified_date`, `source_last_checked`, `corroborated_date` (a second source confirmed the
+value), `official_source`, `source_tier` (official, or secondary where no official page publishes the figure),
+`mcp_record_url`.
+
 ## Licence and attribution
 
 This sample is licensed under **CC BY 4.0**. Please attribute it as:

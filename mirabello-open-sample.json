@@ -3,12 +3,12 @@
   "publisher": "Mirabello Consultancy Ltd.",
   "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for this sample only",
   "attribution": "Source: Mirabello Consultancy (mirabelloconsultancy.com), verified against official sources",
-  "generated": "2026-11-12",
-  "figures_as_of": "2026-11-11",
+  "generated": "2026-12-30",
+  "figures_as_of": "2026-12-30",
   "live_source": "https://mcp.mirabelloconsultancy.com/",
   "terms": "https://www.mirabelloconsultancy.com/ai",
   "note": "Indicative headline figures, not advice. The live, current record for every row is at mcp_record_url. This sample is a snapshot and goes out of date.",
-  "record_count": 146,
+  "record_count": 147,
   "records": [
     {
       "id": "antigua-cbi",
@@ -23,7 +23,7 @@
       "price_valid_until": null,
       "path_to_citizenship": "immediate (citizenship programme)",
       "official_source": "https://cip.gov.ag/",
-      "last_verified": "2026-11-08",
+      "last_verified": "2026-12-27",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/antigua-and-barbuda-citizenship-by-investment",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/antigua-cbi"
     },
@@ -34,13 +34,13 @@
       "country_code": "AR",
       "type": "CBI",
       "status": "operational",
-      "min_investment_amount": 350000,
+      "min_investment_amount": 500000,
       "min_investment_currency": "USD",
       "min_investment_route": "National Treasury contribution",
       "price_valid_until": null,
-      "path_to_citizenship": "Direct citizenship by naturalisation, with no prior residence period, after APCI assessment and a Migraciones decision.",
-      "official_source": "https://www.argentina.gob.ar/noticias/luis-caputo-anuncio-la-puesta-en-marcha-del-programa-de-ciudadania-por-inversion-de",
-      "last_verified": "2026-11-08",
+      "path_to_citizenship": "Direct citizenship by naturalisation after APCI assessment and a Migraciones decision.",
+      "official_source": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352453/20261229",
+      "last_verified": "2026-12-29",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/argentina-citizenship-by-investment",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/argentina-cbi"
     },
@@ -57,7 +57,7 @@
       "price_valid_until": null,
       "path_to_citizenship": "Discretionary: citizenship is conferred only if the Federal Government confirms extraordinary achievements already rendered and still expected are in the special interest of the Republic (StbG section 10 (6)).",
       "official_source": "https://www.bmi.gv.at/406/verleihung.html",
-      "last_verified": "2026-11-08",
+      "last_verified": "2026-12-27",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/austria-citizenship-by-investment",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/austria-merit"
     },
@@ -74,7 +74,7 @@
       "price_valid_until": null,
       "path_to_citizenship": "immediate (citizenship programme)",
       "official_source": "https://cbiu.gov.dm/",
-      "last_verified": "2026-11-11",
+      "last_verified": "2026-12-27",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/dominica-citizenship-by-investment",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/dominica-cbi"
     },
@@ -91,7 +91,7 @@
       "price_valid_until": null,
       "path_to_citizenship": "Direct citizenship by Prime Ministerial decision once the chosen investment is completed.",
       "official_source": "https://egyptcitizenship.gov.eg/ECI/Default.aspx",
-      "last_verified": "2026-11-08",
+      "last_verified": "2026-12-27",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/egypt-citizenship-by-investment",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/egypt-cbi"
     },
@@ -108,7 +108,7 @@
       "price_valid_until": null,
       "path_to_citizenship": "Direct naturalisation under Article 156(5) of the Special Migration and Foreigners Law (Decree 918, 2023): approval in up to six weeks and the passport within about three months, per the official portal.",
       "official_source": "https://adoptingelsalvador.gob.sv",
-      "last_verified": "2026-11-08",
+      "last_verified": "2026-12-27",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/el-salvador-citizenship-by-investment",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/el-salvador-cbi"
     },
@@ -125,7 +125,7 @@
       "price_valid_until": null,
       "path_to_citizenship": "immediate (citizenship programme)",
       "official_source": "https://imagrenada.gd/",
-      "last_verified": "2026-11-08",
+      "last_verified": "2026-12-27",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/grenada-citizenship-by-investment",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/grenada-cbi"
     },
@@ -142,7 +142,7 @@
       "price_valid_until": null,
       "path_to_citizenship": "Not immediate on project routes: residency, then a temporary three-year passport.",
       "official_source": "https://www.moin.gov.jo/default/en",
-      "last_verified": "2026-11-08",
+      "last_verified": "2026-12-27",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/jordan-citizenship-by-investment",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/jordan-cbi"
     },
@@ -156,10 +156,10 @@
       "min_investment_amount": 90000,
       "min_investment_currency": "USD",
       "min_investment_route": "Economic and Climate Resilience Citizenship Contribution",
-      "price_valid_until": "2026-12-31",
+      "price_valid_until": "2027-06-30",
       "path_to_citizenship": "immediate (citizenship programme)",
       "official_source": "https://www.ecrcp.gov.nr/",
-      "last_verified": "2026-11-11",
+      "last_verified": "2026-12-27",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/nauru-citizenship-by-investment",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/nauru-cbi"
     },
@@ -176,7 +176,7 @@
       "price_valid_until": null,
       "path_to_citizenship": "immediate (citizenship programme)",
       "official_source": "https://www.cipsaintlucia.com/",
-      "last_verified": "2026-11-08",
+      "last_verified": "2026-12-27",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/citizenship-by-investment-in-st-lucia",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/st-lucia-cbi"
     },
@@ -193,7 +193,7 @@
       "price_valid_until": null,
       "path_to_citizenship": "immediate (citizenship programme)",
       "official_source": "https://cip.gov.st",
-      "last_verified": "2026-11-10",
+      "last_verified": "2026-12-27",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/sao-tome-principe-citizenship-by-investment",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/sao-tome-cbi"
     },
@@ -210,7 +210,7 @@
       "price_valid_until": null,
       "path_to_citizenship": "Discretionary: citizenship is granted, if at all, by presidential discretion (special naturalisation under s.27(a) Citizenship Act 1973).",
       "official_source": "https://slid.gov.sl/",
-      "last_verified": "2026-11-11",
+      "last_verified": "2026-12-27",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/sierra-leone-citizenship-by-investment",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/sierra-leone-cbi"
     },
@@ -227,7 +227,7 @@
       "price_valid_until": null,
       "path_to_citizenship": "immediate (citizenship programme)",
       "official_source": "https://ciu.gov.kn/",
-      "last_verified": "2026-11-08",
+      "last_verified": "2026-12-27",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/citizenship-by-investment-in-st-kitts-nevis",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/st-kitts-cbi"
     },
@@ -244,7 +244,7 @@
       "price_valid_until": null,
       "path_to_citizenship": "immediate (citizenship programme)",
       "official_source": "https://www.invest.gov.tr/en/investmentguide/pages/acquiring-property-and-citizenship.aspx",
-      "last_verified": "2026-11-08",
+      "last_verified": "2026-12-27",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/turkey-citizenship-by-investment",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/turkey-cbi"
     },
@@ -261,7 +261,7 @@
       "price_valid_until": null,
       "path_to_citizenship": "immediate (citizenship programme)",
       "official_source": "https://vancitizenship.gov.vu/",
-      "last_verified": "2026-11-08",
+      "last_verified": "2026-12-27",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/citizenship-by-investment-in-vanuatu",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/vanuatu-cbi"
     },
@@ -363,7 +363,7 @@
       "price_valid_until": null,
       "path_to_citizenship": null,
       "official_source": "https://www.mfa.am/en/residency/",
-      "last_verified": "2026-11-10",
+      "last_verified": "2026-12-20",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/armenia-residency-by-investment",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/armenia-rbi"
     },
@@ -448,7 +448,7 @@
       "price_valid_until": null,
       "path_to_citizenship": null,
       "official_source": "https://goldenresidency.gov.bh/",
-      "last_verified": "2026-11-07",
+      "last_verified": "2026-12-06",
       "page_url": null,
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/bahrain-gv"
     },
@@ -550,7 +550,7 @@
       "price_valid_until": null,
       "path_to_citizenship": null,
       "official_source": "https://www.gov.br/mre/pt-br/consulado-chicago/Visas/types-of-visa-1/temporary-visas-vitem-1/transfer-of-retirement-income-and-or-death-pension-benefit-vitem-xiv",
-      "last_verified": "2026-11-11",
+      "last_verified": "2026-12-19",
       "page_url": null,
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/brazil-vitem-xiv-retiree"
     },
@@ -1009,7 +1009,7 @@
       "price_valid_until": null,
       "path_to_citizenship": null,
       "official_source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F302",
-      "last_verified": "2026-11-11",
+      "last_verified": "2026-11-27",
       "page_url": null,
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/france-visitor-card"
     },
@@ -1059,7 +1059,7 @@
       "min_investment_route": "no fixed investment threshold",
       "price_valid_until": null,
       "path_to_citizenship": null,
-      "official_source": "https://issu.uoa.gr/fileadmin/depts/uoa.gr/issu/uploads/yp-apofasi_225679_2024_GIA_YPSOS_KOSTOYS_DIABIOSIS_FEK_5223.pdf",
+      "official_source": "https://migration.gov.gr/wp-content/uploads/2024/10/3_%CE%9A%CE%A5%CE%91-%CE%95%CF%80%CE%B1%CF%81%CE%BA%CF%8E%CE%BD-%CF%80%CF%8C%CF%81%CF%89%CE%BD.pdf",
       "last_verified": "2026-10-11",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/greece-financially-independent-person-visa",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/greece-financially-independent-person"
@@ -1077,7 +1077,7 @@
       "price_valid_until": null,
       "path_to_citizenship": "Not directly: the Golden Visa is a residence permit, not a citizenship route.",
       "official_source": "https://migration.gov.gr/en/golden-visa/",
-      "last_verified": "2026-09-28",
+      "last_verified": "2026-11-28",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/greece-golden-visa-by-investment",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/greece-gv"
     },
@@ -1417,7 +1417,7 @@
       "price_valid_until": null,
       "path_to_citizenship": null,
       "official_source": "https://guichet.public.lu/en/citoyens/immigration/plus-3-mois/ressortissant-tiers/investisseur/investisseur-pays-tiers.html",
-      "last_verified": "2026-10-01",
+      "last_verified": "2026-11-26",
       "page_url": null,
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/luxembourg-rbi"
     },
@@ -1434,7 +1434,7 @@
       "price_valid_until": null,
       "path_to_citizenship": "None.",
       "official_source": "https://www.imi.gov.my",
-      "last_verified": "2026-10-11",
+      "last_verified": "2026-11-11",
       "page_url": null,
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/malaysia-mm2h"
     },
@@ -1519,7 +1519,7 @@
       "price_valid_until": null,
       "path_to_citizenship": "Mauritius Citizenship Act 1968 s.9: 12 months of continuous residence plus 5 years in aggregate in the preceding 7, about 6 years at minimum.",
       "official_source": "https://edbmauritius.org/wp-content/uploads/2026/08/EDB-Act-2026.pdf",
-      "last_verified": "2026-11-01",
+      "last_verified": "2026-11-15",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/mauritius-retirement-residence-permit",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/mauritius-retired-non-citizen"
     },
@@ -1660,6 +1660,23 @@
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/new-zealand-rbi"
     },
     {
+      "id": "new-zealand-business-investor",
+      "name": "New Zealand Business Investor Visa",
+      "country": "New Zealand",
+      "country_code": "NZ",
+      "type": "RBI",
+      "status": "operational",
+      "min_investment_amount": 1000000,
+      "min_investment_currency": "NZD",
+      "min_investment_route": "Purchase of an established New Zealand business (standard NZD 1m; fast track NZD 2m)",
+      "price_valid_until": null,
+      "path_to_citizenship": null,
+      "official_source": "https://www.immigration.govt.nz/visas/business-investor-work-visa/",
+      "last_verified": "2026-11-25",
+      "page_url": "https://www.mirabelloconsultancy.com/immigration/new-zealand-business-investor-visa",
+      "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/new-zealand-business-investor"
+    },
+    {
       "id": "new-zealand-retirement-visa",
       "name": "New Zealand Retirement Visas (Temporary Retirement Visitor, Parent Retirement Resident)",
       "country": "New Zealand",
@@ -1672,7 +1689,7 @@
       "price_valid_until": null,
       "path_to_citizenship": null,
       "official_source": "https://www.immigration.govt.nz/visas/temporary-retirement-visitor-visa/",
-      "last_verified": "2026-11-06",
+      "last_verified": "2026-12-29",
       "page_url": null,
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/new-zealand-retirement-visa"
     },
@@ -1706,7 +1723,7 @@
       "price_valid_until": null,
       "path_to_citizenship": "No direct path.",
       "official_source": "https://omanresidence.gov.om/en-us/",
-      "last_verified": "2026-07-01",
+      "last_verified": "2026-12-11",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/oman-golden-visa",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/oman-gv"
     },
@@ -1859,7 +1876,7 @@
       "price_valid_until": null,
       "path_to_citizenship": "No direct path.",
       "official_source": "https://pra.gov.ph/SRRVisa",
-      "last_verified": "2026-09-26",
+      "last_verified": "2026-11-28",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/philippines-special-resident-retiree-visa",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/philippines-srrv"
     },
@@ -2199,7 +2216,7 @@
       "price_valid_until": null,
       "path_to_citizenship": null,
       "official_source": "https://www.mfa.go.th/en/publicservice/non-immigrant-visa-o-a-long-stay",
-      "last_verified": "2026-11-11",
+      "last_verified": "2026-12-12",
       "page_url": null,
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/thailand-oa-ox-retirement"
     },
@@ -2216,7 +2233,7 @@
       "price_valid_until": null,
       "path_to_citizenship": null,
       "official_source": "https://www.thailandprivilege.co.th",
-      "last_verified": "2026-11-06",
+      "last_verified": "2026-12-29",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/thailand-elite-residency",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/thailand-privilege"
     },
@@ -2301,7 +2318,7 @@
       "price_valid_until": null,
       "path_to_citizenship": "No formal path.",
       "official_source": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
-      "last_verified": "2026-11-11",
+      "last_verified": "2026-12-27",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/united-arab-emirates-golden-visa",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/uae-gv"
     },
@@ -2318,7 +2335,7 @@
       "price_valid_until": null,
       "path_to_citizenship": "No statutory route to citizenship through residence.",
       "official_source": "https://uaelegislation.gov.ae/en/legislations/1601",
-      "last_verified": "2026-11-11",
+      "last_verified": "2026-11-22",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/uae-retirement-visa",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/uae-retirement"
     },
@@ -2414,13 +2431,13 @@
       "country_code": "US",
       "type": "RBI",
       "status": "operational",
-      "min_investment_amount": 800000,
+      "min_investment_amount": 937500,
       "min_investment_currency": "USD",
-      "min_investment_route": "EB-5 Targeted Employment Area investment",
+      "min_investment_route": "EB-5 Targeted Employment Area or infrastructure investment, petitions filed on or after 1 January 2027",
       "price_valid_until": null,
       "path_to_citizenship": null,
       "official_source": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/eb-5-immigrant-investor-program",
-      "last_verified": "2026-10-13",
+      "last_verified": "2026-12-30",
       "page_url": "https://www.mirabelloconsultancy.com/immigration/residency-by-investment-in-the-usa-eb-5",
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/usa-eb5"
     },
@@ -2488,7 +2505,7 @@
       "price_valid_until": null,
       "path_to_citizenship": "Not a direct route.",
       "official_source": "https://immigration.gov.vn",
-      "last_verified": "2026-06-04",
+      "last_verified": "2026-11-11",
       "page_url": null,
       "mcp_record_url": "https://mcp.mirabelloconsultancy.com/v1/programmes/vietnam-rbi"
     }

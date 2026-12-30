@@ -20,11 +20,11 @@ configs:
 # Mirabello Investment Migration Programmes: Open Sample
 
 A small, openly licensed sample of the investment-migration dataset maintained by **Mirabello Consultancy**
-(Zurich, Dubai, Hong Kong): 146 citizenship-by-investment (15) and residence-by-investment / golden visa
-(131) programmes, each with its headline minimum investment, path to citizenship, official government
+(Zurich, Dubai, Hong Kong): 147 citizenship-by-investment (15) and residence-by-investment / golden visa
+(132) programmes, each with its headline minimum investment, path to citizenship, official government
 source and the date the figure was last verified.
 
-Figures as of 2026-11-11. Generated 2026-11-12.
+Figures as of 2026-12-30. Generated 2026-12-30.
 
 ## The live source
 
@@ -64,7 +64,7 @@ live MCP record.
 ## Verification log
 
 `mirabello-verification-log.csv` records, for the same programmes, which field was verified, when, and against
-which official source: 574 field verifications, 364 of them since 1 September 2026. It
+which official source: 576 field verifications, 367 of them since 1 September 2026. It
 contains no figures; the values are in the live MCP record. Columns: `programme_id`, `programme`, `type`,
 `field`, `verified_date`, `source_last_checked`, `corroborated_date` (a second source confirmed the
 value), `official_source`, `source_tier` (official, or secondary where no official page publishes the figure),
@@ -74,7 +74,7 @@ value), `official_source`, `source_tier` (official, or secondary where no offici
 
 This sample is licensed under **CC BY 4.0**. Please attribute it as:
 
-> Source: Mirabello Consultancy (mirabelloconsultancy.com), verified against official sources, as of 2026-11-11.
+> Source: Mirabello Consultancy (mirabelloconsultancy.com), verified against official sources, as of 2026-12-30.
 
 The licence covers this sample only. The full Mirabello dataset, the Mirabello Investment Migration Index
 and its scores, and the provenance layer remain under the Mirabello terms: https://www.mirabelloconsultancy.com/ai
